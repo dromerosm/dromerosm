@@ -1,6 +1,6 @@
 # Hi, I'm Diego 👋
 
-Engineer and pilgrim from Zaragoza, Spain. By day I co-lead Tech Enablement at the Global AI Office of [NTT DATA](https://www.nttdata.com/global/en/) GIH/HQ, where I help teams put applied AI to real use. The rest of the time you'll find me walking the Camino de Santiago, playing with small robots, or building something my family or I really need.
+Engineer and pilgrim from Zaragoza, Spain. By day I'm Technical Manager of AI Technology Enablement at the Global AI Office of [NTT DATA](https://www.nttdata.com/global/en/) GIH/HQ, where I help teams put applied AI to real use. The rest of the time you'll find me walking the Camino de Santiago, playing with small robots, or building something my family or I really need.
 
 I'm Gen X. I went back to writing code when AI tools let me go from an idea to something that works in one evening. My book is about that change, and so are most of these repos.
 
